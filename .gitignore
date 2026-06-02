@@ -1,0 +1,47 @@
+# STM32CubeMX generated build output
+build/
+
+# STM32CubeMX scratch
+mx.scratch
+
+# Keil MDK-ARM output
+MDK-ARM/*/Listings/
+MDK-ARM/*/Objects/
+MDK-ARM/*/*.uvguix.*
+MDK-ARM/*/*.scvd
+MDK-ARM/*/*.crf
+MDK-ARM/*/*.d
+MDK-ARM/*/*.o
+MDK-ARM/*/*.axf
+MDK-ARM/*/*.hex
+MDK-ARM/*/*.bin
+MDK-ARM/*/*.htm
+MDK-ARM/*/*.lnp
+MDK-ARM/*/*.sct
+MDK-ARM/*/*.dep
+MDK-ARM/*/JLink*
+MDK-ARM/*/RTE/
+
+# VSCode
+.vscode/
+.settings/
+
+# Clangd
+.clangd
+.cache/
+
+# CMake generated
+CMakeFiles/
+cmake-build-*/
+
+# OS files
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# IDE temp files
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
